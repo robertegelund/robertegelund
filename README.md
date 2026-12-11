@@ -2,6 +2,8 @@
 
 Her ligger prosjektene mine innen webutvikling og programmering. De fleste README-ene er på norsk.
 
+Idéene til prosjektene er mine, og mye av arbeidet med dem har jeg gjort selv. Nyere forbedringer og videreutvikling er gjort i samarbeid med [Claude Code](https://www.claude.com/product/claude-code).
+
 ## Utvalgte prosjekter
 
 ### [Foreign Aid Kit](https://github.com/robertegelund/foreign-aid-kit)
