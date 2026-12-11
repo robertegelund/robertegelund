@@ -18,6 +18,7 @@ SvelteKit, Svelte 5, Mapbox GL JS, OECD-data hentet ved bygg, Playwright og axe-
 En prototype på en webapp der folk kan lese og dele historier om livet og psykisk helse, og finne fagfolk og influensere som jobber med temaet. Historiene kan publiseres med bilde og slettes uten innlogging, med en hemmelig slettenøkkel i nettleseren.
 
 Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs.
+[Se appen](https://flokken-var.netlify.app/)
 
 ## Andre prosjekter
 
