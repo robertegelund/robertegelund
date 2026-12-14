@@ -20,6 +20,12 @@ En testversjon av en webapp der folk kan lese og dele historier om livet og psyk
 Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs. Testet med node:test, Vitest, Playwright og axe-core.
 [Se appen](https://flokken-var.netlify.app/)
 
+### Psykologfinner (privat, under utvikling)
+
+Et verktøy som skal gjøre veien til psykologhjelp kortere, slik at folk som trenger behandling, raskere kommer til en psykolog som passer for dem. Prosjektet er ikke offentlig ennå. Ta gjerne kontakt hvis du vil vite mer.
+
+React og TypeScript, Python med FastAPI, PostgreSQL og Docker. Bygget med vekt på universell utforming.
+
 ## Andre prosjekter
 
 **Web**
