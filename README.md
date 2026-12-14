@@ -10,14 +10,14 @@ Idéene til prosjektene er mine, og mye av arbeidet med dem har jeg gjort selv (
 
 Viser hvor mye offisiell utviklingshjelp (ODA) Norge har gitt til hvert land i Afrika, Europa og Asia, basert på tall fra OECD. Du kan velge kontinent eller land på et interaktivt kart, eller fra en landliste, og se beløp, Norges andel og utvikling over tid. Laget for WCAG 2.1 AA.
 
-SvelteKit, Svelte 5, Mapbox GL JS, OECD-data hentet ved bygg, Playwright og axe-core.
+SvelteKit, Svelte 5, Mapbox GL JS og OECD-data hentet ved bygg.
 [Se appen](https://robertegelund.github.io/foreign-aid-kit/)
 
 ### [Flokken vår](https://github.com/robertegelund/flokken-var)
 
 En testversjon av en webapp der folk kan lese og dele historier om livet og psykisk helse, og finne fagfolk som jobber med temaet. Historiene kan publiseres med bilde og slettes uten innlogging, med en hemmelig slettenøkkel i nettleseren. En egen side viser tall om psykisk helse i Norge fra FHI og SSB, med valg av fylke og aldersgruppe. Historiene og fagfolkene i appen er fiktive.
 
-Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs. Testet med node:test, Vitest, Playwright og axe-core.
+Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs.
 [Se appen](https://flokken-var.netlify.app/)
 
 ### Psykologfinner (privat, under utvikling)
