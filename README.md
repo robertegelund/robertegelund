@@ -1,8 +1,8 @@
 # Hei, jeg er Robert
 
-Her ligger noe av koden min innen webutvikling og programmering. De fleste README-ene er på norsk.
+Her ligger noen av prosjektene mine innen webutvikling og programmering. De fleste README-ene er på norsk.
 
-Idéene til prosjektene er mine, og mye av arbeidet med dem har jeg gjort selv (fra 2020 til før 2025/2026). Nyere forbedringer og videreutvikling er gjort i samarbeid med [Claude Code](https://www.claude.com/product/claude-code).
+Prosjektene er basert på mine egne idéer eller skoleoppgaver, og mye av arbeidet med dem har jeg gjort selv (fra 2020 til før 2025/2026). Nyere forbedringer og videreutvikling er gjort i samarbeid med [Claude Code](https://www.claude.com/product/claude-code).
 
 ## Utvalgte prosjekter
 
