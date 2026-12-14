@@ -15,9 +15,9 @@ SvelteKit, Svelte 5, Mapbox GL JS, OECD-data hentet ved bygg, Playwright og axe-
 
 ### [Flokken vår](https://github.com/robertegelund/flokken-var)
 
-En prototype på en webapp der folk kan lese og dele historier om livet og psykisk helse, og finne fagfolk og influensere som jobber med temaet. Historiene kan publiseres med bilde og slettes uten innlogging, med en hemmelig slettenøkkel i nettleseren.
+En testversjon av en webapp der folk kan lese og dele historier om livet og psykisk helse, og finne fagfolk som jobber med temaet. Historiene kan publiseres med bilde og slettes uten innlogging, med en hemmelig slettenøkkel i nettleseren. En egen side viser tall om psykisk helse i Norge fra FHI og SSB, med valg av fylke og aldersgruppe. Historiene og fagfolkene i appen er fiktive.
 
-Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs.
+Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs. Testet med node:test, Vitest, Playwright og axe-core.
 [Se appen](https://flokken-var.netlify.app/)
 
 ## Andre prosjekter
