@@ -24,6 +24,6 @@ Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs. Laget 
 
 ### Psykologfinner (privat, under utvikling)
 
-Et verktøy som skal gjøre veien til psykologhjelp kortere, slik at folk som trenger behandling, raskere kommer til en psykolog som passer for dem. Prosjektet er ikke offentlig.
+Et verktøy som skal gjøre veien til psykologhjelp kortere. Prosjektet er ikke offentlig.
 
 React og TypeScript, Python med FastAPI, PostgreSQL og Docker. Laget for WCAG 2.1 AA (universell utforming) med Digdirs designsystem.
