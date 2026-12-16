@@ -27,3 +27,5 @@ Svelte 5, Netlify Functions, PostgreSQL med Drizzle ORM og Netlify Blobs. Laget 
 Et verktøy som skal gjøre veien til psykologhjelp kortere. Prosjektet er ikke offentlig.
 
 React og TypeScript, Python med FastAPI, PostgreSQL og Docker. Laget for WCAG 2.1 AA (universell utforming) med Digdirs designsystem.
+
+I am experimenting with the Borealis language model by The National Library in the application.
