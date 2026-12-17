@@ -28,4 +28,4 @@ Et verktøy som skal gjøre veien til psykologhjelp kortere. Prosjektet er ikke 
 
 React og TypeScript, Python med FastAPI, PostgreSQL og Docker. Laget for WCAG 2.1 AA (universell utforming) med Digdirs designsystem.
 
-I am experimenting with the Borealis language model by The National Library in the application.
+Jeg eksperimenterer med Borealis-modellen til Nasjonalbiblioteket i prosjektet.
